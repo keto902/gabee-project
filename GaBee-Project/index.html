@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GaBee - საოჯახო საფუტკრე</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+GO:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container header-flex">
+            <a href="#" class="logo">GaBee<span>.</span></a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero">მთავარი</a>
+                <a href="#products">პროდუქცია</a>
+                <a href="#weather">საფუტკრე</a>
+                <a href="#about">ჩვენ შესახებ</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="cartToggleBtn" class="cart-btn">
+                    🛒 კალათა (<span id="cartCount">0</span>)
+                </button>
+                
+                <div class="burger-menu" id="burgerBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <h1>GaBee — საოჯახო საფუტკრე</h1>
+                <p>კეთილი იყოს თქვენი მობრძანება GaBee-ს საოჯახო სამყაროში, სადაც 40 წელზე მეტია ერთგულებითა და უდიდესი სიყვარულით ვუფრთხილდებით თაობიდან თაობაზე გადაცემულ საოჯახო ტრადიციას.</p>
+                <a href="#products" class="btn-main">იხილეთ პროდუქტები</a>
+            </div>
+        </section>
+
+        <section id="products" class="products-section">
+            <div class="container">
+                <h2 class="section-title">ჩვენი პროდუქცია</h2>
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">ყველა</button>
+                    <button class="filter-btn" data-category="honey">თაფლი</button>
+                    <button class="filter-btn" data-category="medical">სამკურნალო</button>
+                    <button class="filter-btn" data-category="other">სხვა</button>
+                </div>
+
+                <div class="products-grid" id="productsGrid"></div>
+            </div>
+        </section>
+
+        <section id="weather" class="weather-section">
+            <div class="container weather-card">
+                <h2>ამინდი გურნის საფუტკრეში 🐝</h2>
+                <p>ნახეთ, რა ამინდია ახლა ჩვენს სკებთან და რას აკეთებენ ფუტკრები:</p>
+                
+                <div id="weatherLoader">ინფორმაცია იტვირთება სერვერიდან...</div>
+                
+                <div id="weatherInfo" class="weather-info hidden">
+                    <div class="weather-temp"><span id="tempValue">0</span>°C</div>
+                    <div class="weather-status" id="weatherStatusText">--</div>
+                    <div class="bee-behavior" id="beeBehaviorComment">--</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+    <div class="container about-grid">
+        <div class="about-text">                  
+            <h2 class="about-title">საოჯახო ტრადიცია</h2>
+            
+            <p><span class="highlight">GaBee</span> არის საოჯახო ბიზნესი, რომლის ფესვებიც მეფუტკრეობის სფეროდან მოდის და სათავეს ჯერ კიდევ საბჭოთა პერიოდში, ჩვენი საყვარელი ბაბუის საფუტკრიდან იღებს. უკვე <span class="highlight">40 წელზე მეტია</span> ვინარჩუნებთ ამ ტრადიციას და ვაგრძელებთ იმ თაფლის წარმოებას, რომელიც ქართული ბუნების ტკბილ ნექტარსა და საუცხოო არომატებს აცოცხლებს.</p>
+            
+            <p>დღეს ჩვენი საფუტკრე <span class="highlight">იმერეთში</span>, ტყიბულის რაიონის სოფლებში (გურნა, კითხიჯი, საჭირიგვერდი) მდებარეობს. ჩვენ მომხმარებელს ვთავაზობთ <span class="highlight">100%-ით ნატურალურ</span> თაფლსა და სხვადასხვა სამკურნალო პროდუქტებს.</p>
+        </div>
+        
+        <div class="about-img">
+            <img src="safutkre.jpg" alt="საფუტკრე">
+        </div>
+    </div>
+</section>
+
+       
+    </main>
+
+    <footer class="main-footer">
+    <div class="container footer-content">
+        
+        <div class="footer-brand">
+            <h3>GaBee<span>.</span></h3>
+            <p>100%-ით ნატურალური ფუტკრის პროდუქტების</p>
+        </div>
+
+        <div class="footer-contact">
+            <h4>კონტაქტი</h4>
+            <p>📍 <strong>მისამართი:</strong> ტყიბული, სოფელი გურნა</p>
+            <p>📞 <strong>ტელეფონი:</strong> <a href="tel:+9955XXXXXXXX">+995 5XX XX XX XX</a></p>
+        </div>
+
+        <div class="footer-social">
+            <h4>გამოგვიყევით</h4>
+            <div class="social-links">
+                <a href="#" target="_blank" class="social-btn fb">Facebook</a>
+                <a href="#" target="_blank" class="social-btn ig">Instagram</a>
+            </div>
+        </div>
+
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 GaBee. ყველა უფლება დაცულია.</p>
+    </div>
+</footer>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>თქვენი კალათა</h3>
+            <button id="cartCloseBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            </div>
+        <div class="cart-footer">
+            <div class="cart-total">სულ: <span id="cartTotalSum">0</span> ₾</div>
+            <button class="btn-checkout" onclick="alert('შეკვეთა მიღებულია! მადლობა.')">შეკვეთის გაფორმება</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <div id="cookieBanner" class="cookie-banner hidden">
+        <p>ეს ვებ-გვერდი იყენებს ფაილებს საუკეთესო გამოცდილების უზრუნველსაყოფად.</p>
+        <button id="acceptCookiesBtn" class="btn-cookie">ვეთანხმები</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
